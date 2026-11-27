@@ -5,6 +5,7 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   output: 'static',
   site: 'https://photo.ctorres.lat',
+  compressHTML: true,
   vite: {
     css: {
       preprocessorOptions: {},
